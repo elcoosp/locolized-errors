@@ -2,3 +2,5 @@
 /coverage
 *.profraw
 lcov.info
+ship.toml
+.github/pr-body.md

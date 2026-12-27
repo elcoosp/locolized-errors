@@ -190,6 +190,8 @@ fn strip_error_suffix(name: &str) -> &str {
 
 #[cfg(test)]
 mod tests {
+    // `unwrap` is the test-failure mechanism in these unit tests, hence the
+    // scoped lint exception.
     #![allow(clippy::unwrap_used)]
     use super::{KNOWN_KIND_KEYS, KnownKind, resolve_kind, strip_error_suffix};
     use crate::attrs::ContainerAttrs;

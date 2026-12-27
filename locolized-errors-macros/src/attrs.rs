@@ -170,6 +170,8 @@ const STATUS_RANGE_MESSAGE: &str = "`status` must be an integer HTTP status code
 
 #[cfg(test)]
 mod tests {
+    // `unwrap` is the test-failure mechanism in these unit tests, hence the
+    // scoped lint exception.
     #![allow(clippy::unwrap_used)]
     use quote::quote;
     use syn::{Attribute, parse_quote};

@@ -497,6 +497,8 @@ fn stream_params_arm(variant_ident: &Ident, fields: &Fields) -> TokenStream {
 
 #[cfg(test)]
 mod tests {
+    // `unwrap` is the test-failure mechanism in these unit tests, hence the
+    // scoped lint exception.
     #![allow(clippy::unwrap_used)]
     use super::expand;
     use quote::quote;

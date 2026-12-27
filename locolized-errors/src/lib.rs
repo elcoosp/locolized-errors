@@ -378,6 +378,8 @@ fn bad_request_envelope(code: &(impl Serialize + ?Sized), message: &str) -> Stri
 
 #[cfg(test)]
 mod tests {
+    // `unwrap`/`panic!` are the test-failure mechanism in these unit tests,
+    // hence the scoped lint exception.
     #![allow(clippy::panic, clippy::unwrap_used)]
     use super::{__status, ErrorKind, LocalizedApiError, loco_error_from_kind};
     use crate::loco_rs::errors::Error;

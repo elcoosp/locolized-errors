@@ -66,6 +66,8 @@ pub(crate) fn to_kebab_case(input: &str) -> String {
 
 #[cfg(test)]
 mod tests {
+    // `unwrap` is the test-failure mechanism in these unit tests, hence the
+    // scoped lint exception.
     #![allow(clippy::unwrap_used)]
     use super::to_kebab_case;
 

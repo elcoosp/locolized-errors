@@ -31,7 +31,7 @@
 
 ```toml
 [dependencies]
-locolized_errors = "0.2"
+locolized_errors = "0.3"
 ```
 
 MSRV: Rust **1.94** (required by `loco-rs` 1.x), edition 2024.

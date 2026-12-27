@@ -14,3 +14,9 @@ updates:
     groups:
       actions:
         patterns: ["*"]
+    ignore:
+      # dtolnay/rust-toolchain tags are Rust toolchain versions (the MSRV pin
+      # in ci.yml must stay the workspace `rust-version`), not action releases:
+      # a group bump once rewrote `@1.94.0` to a nonexistent `@1.120.0` and
+      # broke the MSRV job on every CI run since.
+      - dependency-name: "dtolnay/rust-toolchain"

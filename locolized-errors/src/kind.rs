@@ -105,6 +105,8 @@ impl From<ErrorKind> for StatusCode {
 
 #[cfg(test)]
 mod tests {
+    // `unwrap` is the test-failure mechanism in these unit tests, hence the
+    // scoped lint exception.
     #![allow(clippy::unwrap_used)]
     use super::ErrorKind;
     use crate::__response_from_json;
